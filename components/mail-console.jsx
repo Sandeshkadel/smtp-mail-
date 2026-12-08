@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import {
-  Activity, Archive, ArrowDownLeft, ArrowLeft, ArrowUpRight, AtSign, Bell,
+  Activity, Archive, ArrowDownLeft, ArrowLeft, ArrowRight, ArrowUpRight, AtSign, Bell,
   Check, ChevronDown, ChevronLeft, ChevronRight, CircleHelp, Clock3,
   FileText, Inbox, LogOut, Mail, Menu, MoreHorizontal, Paperclip, Plus,
   RefreshCw, Search, Send, Settings, ShieldCheck, SlidersHorizontal,
